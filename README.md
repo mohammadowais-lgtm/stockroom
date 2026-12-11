@@ -1,5 +1,6 @@
 # StockOS Pro — Smart Business, Inventory & GST Billing OS
 
+https://stockroom-mu-ochre.vercel.app
 
 ## Features Included
 - 10-Second Industry Auto-Setup (Clothing, Candy, Shoes, Groundnut Factory, Industrial, Agro & Custom)
