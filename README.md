@@ -1,8 +1,5 @@
 # StockOS Pro — Smart Business, Inventory & GST Billing OS
 
-## Quick Launch
-1. Open `index.html` directly in any browser, OR
-2. Drag & drop this folder onto https://app.netlify.com/drop to host live for free.
 
 ## Features Included
 - 10-Second Industry Auto-Setup (Clothing, Candy, Shoes, Groundnut Factory, Industrial, Agro & Custom)
