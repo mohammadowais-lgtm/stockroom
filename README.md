@@ -1,4 +1,4 @@
-# StockOS Pro — Smart Business, Inventory & GST Billing OS
+# StockRoom  — Smart Business, Inventory & GST Billing OS
 
 https://stockroom-mu-ochre.vercel.app
 
